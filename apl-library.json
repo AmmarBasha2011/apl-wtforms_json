@@ -1,0 +1,20 @@
+{
+  "name": "wtforms_json",
+  "package": "WTForms-JSON",
+  "version": "1.0.0",
+  "title": "مكتبة wtforms_json — مكتبة wtforms_json للغة APL للغة APL",
+  "description": "مكتبة wtforms_json للغة APL. كلمات عربية للغة APL تلف حزمة wtforms_json.",
+  "entry": "wtforms_json_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "WTForms-JSON"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wtforms_json"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wtforms_json"
+}
